@@ -235,6 +235,10 @@ export class Station {
   }
   reverse() {
     if (this.running) return
+    if (this.auto) {
+      this.auto = false
+      this.notify('Direction changed · Auto DJ off')
+    }
     this.from = this.to
     this.suggest()
   }

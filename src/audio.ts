@@ -181,13 +181,17 @@ export class Channel {
 
   setLoop(active: boolean, size = this.loopBeats) {
     if (!this.track) return
-    const pos = this.position()
     this.loopBeats = clamp(size, 0.25, 32)
+    const previous = this.loop
+    if (!active && !previous) return
+    const pos = this.position()
     const length = Math.min(beat(this.track) * this.loopBeats, this.track.duration)
-    const first = this.loop?.start ?? snap(this.track, Math.max(0, pos - beat(this.track) * 0.48))
+    const first = previous?.start ?? snap(this.track, Math.max(0, pos - beat(this.track) * 0.48))
     this.loop = active ? { start: Math.min(first, this.track.duration - length), size: length } : null
-    if (this.started) this.play(this.loop && pos >= this.loop.start + length ? this.loop.start : pos)
-    else if (active) this.play(this.loop!.start)
+    const next = this.loop && pos >= this.loop.start + length ? this.loop.start : pos
+    if (this.started) this.play(next)
+    else if (this.loop && !previous) this.play(this.loop.start)
+    else this.offset = next
   }
 
   setEq(name: Eq, v: number) {
