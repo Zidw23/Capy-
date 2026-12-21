@@ -1,0 +1,72 @@
+[
+  {
+    "id": "demo1",
+    "title": "Mirage",
+    "artist": "Sol Verde",
+    "genre": "Latin Tech House",
+    "bpm": 124,
+    "key": "Am",
+    "file": "/audio/1.mp3",
+    "bars": 64
+  },
+  {
+    "id": "demo2",
+    "title": "After Hours",
+    "artist": "Kairo",
+    "genre": "Afro House",
+    "bpm": 126,
+    "key": "Am",
+    "file": "/audio/2.mp3",
+    "bars": 64
+  },
+  {
+    "id": "demo3",
+    "title": "Velvet Radio",
+    "artist": "Luma Rue",
+    "genre": "French House",
+    "bpm": 122,
+    "key": "Dm",
+    "file": "/audio/3.mp3",
+    "bars": 64
+  },
+  {
+    "id": "demo4",
+    "title": "Obsidian",
+    "artist": "Ren Atlas",
+    "genre": "Bass House",
+    "bpm": 128,
+    "key": "Em",
+    "file": "/audio/4.mp3",
+    "bars": 64
+  },
+  {
+    "id": "demo5",
+    "title": "Maré Alta",
+    "artist": "Isa Lua",
+    "genre": "Latin Dance",
+    "bpm": 120,
+    "key": "Dm",
+    "file": "/audio/5.mp3",
+    "bars": 64
+  },
+  {
+    "id": "demo6",
+    "title": "Solar Club",
+    "artist": "Club Miel",
+    "genre": "Disco House",
+    "bpm": 124,
+    "key": "F",
+    "file": "/audio/6.mp3",
+    "bars": 64
+  },
+  {
+    "id": "demo7",
+    "title": "Night Bloom",
+    "artist": "Eira Vale",
+    "genre": "Melodic House",
+    "bpm": 127,
+    "key": "Am",
+    "file": "/audio/7.mp3",
+    "bars": 64
+  }
+]
